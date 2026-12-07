@@ -1,34 +1,29 @@
-# 🍷 GAMEI | Hospitalidade de Experiência
+# GAMEI | MVP web
 
-<<<<<<< HEAD
-Um MVP de um restaurante experiencial focado em cápsulas intimistas e personalizáveis para casais, localizado na Zona Sul do Rio de Janeiro.
-=======
-Um restaurante experiencial focado em cápsulas intimistas e personalizáveis para casais, localizado na Zona Sul do Rio de Janeiro.
->>>>>>> 5b503d0b8c9d0cd8a4b8e05ac1e408f935a2df77
+Protótipo web para o conceito de um restaurante experiencial na Zona Sul do Rio de Janeiro, com cápsulas privativas e personalizáveis para casais.
 
-!GAMEI Preview
+## Stack
 
-## 🛠️ Tecnologias
-- **Front-end:** HTML, CSS e JavaScript Vanilla.
+- **Front-end:** HTML, CSS e JavaScript.
 - **Back-end:** Node.js, Express, SQLite3 e Zod.
 
-## ⚙️ Como rodar o projeto
+## Como rodar localmente
 
-1. **Instale as dependências do Back-end:**
-   Navegue até a pasta `backend` pelo terminal e instale os pacotes:
+Pré-requisitos: Node.js e npm.
+
+1. Na raiz do repositório, instale as dependências e suba o back-end:
+
    ```bash
    cd backend
    npm install
-   ```
-
-2. **Inicie o servidor (Back-end):**
-   Ainda na pasta `backend`, rode o comando:
-   ```bash
    npm start
    ```
-   *(O servidor rodará em `http://localhost:3000`)*
 
-3. **Abra o Front-end:**
-   Abra o arquivo `index.html` (dentro da pasta `frontend`) no seu navegador ou via Live Server no VS Code.
+2. Com o back-end rodando em `http://localhost:3000`, abra [`frontend/index.html`](frontend/index.html) no navegador ou sirva a pasta `frontend` com a extensão Live Server do VS Code.
 
-Pronto! O site já estará funcionando e conectado ao banco de dados local.
+## Estrutura
+
+- [`frontend/`](frontend/): interface web.
+- [`backend/`](backend/): código do servidor e dependências da API.
+
+Este repositório apresenta um MVP. As instruções acima são para uso local.
